@@ -1,0 +1,52 @@
+/* Reset simples */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: system-ui, sans-serif;
+    background-color: #16a34a;
+    color: #f1f5f9;
+    line-height: 1.5;
+    /*background-color: #16a34a;*/
+}
+
+/* Layout */
+header, footer {
+    background: #111827;
+    color: #f1f5f9;
+    text-align: center;
+    padding: 1rem;
+}
+
+main {
+    padding: 1rem;
+}
+
+/* Componentes */
+.card {
+    background: #1f2937;
+    border-radius: 12px;
+    padding: 1rem;
+    margin: 1rem 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+button {
+    background: #22c55e;
+    color: white;
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+/* Responsividade */
+@media (min-width: 600px) {
+    main {
+        max-width: 600px;
+        margin: auto;
+    }
+}
